@@ -1,0 +1,1 @@
+Aqui explico como funciona el sistema de FSM
