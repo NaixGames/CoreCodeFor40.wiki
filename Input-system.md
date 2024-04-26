@@ -1,0 +1,1 @@
+Aca explico como manejo el sistema de inputs.
