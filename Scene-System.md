@@ -1,0 +1,1 @@
+Aqui explico como manejo scenes en Godot.
