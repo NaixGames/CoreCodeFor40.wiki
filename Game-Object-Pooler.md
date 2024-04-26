@@ -1,0 +1,1 @@
+Aca explico como funciona el sistema de Game Object Pooler
