@@ -34,5 +34,3 @@ Los estados tambien pueden reaccionar a eventos o señales externas usando Queue
 
 
 Ademas como fue dicho anteriormente uno puede hacer AI que sean maquinas de estado. Esto es util pues separa la capa de actores con la capa de input. Para hacer esto solo basta elegir AI en la opcion de creacion de maquina de estado. Luego el nodo que fue creado para ser AI hay que dejarlo de hijo de la FSM del actor y ponerle en el campo de input del FSM.
-
-TODO: Como conectar un actor con un Actor AI.
