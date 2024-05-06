@@ -20,3 +20,4 @@ Lo importante es el primer campo de SceneToUIDMapping. Ahi es donde hay que agre
 
 ![image](https://github.com/NaixGames/CoreCodeFor40/assets/91845220/a6385103-942d-455f-b1ae-5d1f4496b264)
 
+Una vez pegados ambos nombres en el diccionaria recordar apretar "agregar key" luego en el SceneDatabase apretar "Update scene database mappings". Notar que dado que el scenedatabase guarda los UID, si alguna escena es movida en el proyecto, solo basta borrar los diccionarios inferiores y volver a apretar "Update scene database mappings".
